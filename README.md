@@ -8,8 +8,7 @@ was found, and what was **not** attempted.
 suite. It is not a vulnerability report, not a security audit, and it
 contains no exploit or proof-of-concept code.** See [AUDIT.md](AUDIT.md) for
 the full write-up and [AUDIT.md's closing section](AUDIT.md#why-there-is-no-working-poc-in-this-repository)
-for why a working exploit harness was deliberately not built, even though
-the original intent was a bug-bounty submission.
+for why a working exploit harness was deliberately not built.
 
 ## What's in this repo
 
